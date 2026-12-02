@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "✉️ Orders, shipping, returns / Bestellung, Versand, Rücksendung"
+    url: "mailto:info@sohacomp.com"
+    about: "Private matters by e-mail, not here. / Persönliche Anliegen bitte per E-Mail, nicht hier."
+  - name: "🌐 Website & FAQ"
+    url: "https://smart-doorsign.com"
+    about: "Product information and frequently asked questions. / Produktinfos und häufige Fragen."
