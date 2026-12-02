@@ -20,25 +20,7 @@ body:
     id: solution
     attributes:
       label: "Your idea / Deine Idee"
-      description: "How should DoorTag help you? / Wie sollte DoorTag dir helfen?"
+      description: "You can also drag & drop pictures into the textarea. / Du kannst auch Bilder in das Textfeld ziehen."
     validations:
       required: true
 
-  - type: dropdown
-    id: area
-    attributes:
-      label: "Area / Bereich"
-      multiple: true
-      options:
-        - "App (Windows)"
-        - "App (macOS)"
-        - "DoorTag device / Gerät"
-        - "Microsoft Teams"
-        - "OBS"
-        - "Other / Sonstiges"
-
-  - type: textarea
-    id: extra
-    attributes:
-      label: "Anything else? / Sonst noch etwas?"
-      description: "Sketches, examples, links. / Skizzen, Beispiele, Links."

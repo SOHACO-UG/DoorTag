@@ -67,18 +67,20 @@ body:
     validations:
       required: true
 
-  - type: dropdown
-    id: integration
+  - type: input
+    id: firmware_version
     attributes:
-      label: "Integrations in use / Genutzte Integrationen"
-      multiple: true
-      options:
-        - "None / Keine"
-        - "Microsoft Teams"
-        - "OBS"
+      label: "DoorTag firmware version / Version der DoorTag-Firmware"
+      placeholder: "e.g. 1.1.0"
+    validations:
+      required: true
 
   - type: textarea
     id: attachments
     attributes:
-      label: "Screenshots, videos, error messages / Screenshots, Videos, Fehlermeldungen"
-      description: "Drag files in here. / Dateien einfach hier hineinziehen."
+      label: "Logs, screenshots, videos, error messages / Logs, Screenshots, Videos, Fehlermeldungen"
+      description: |
+        Drag files in here. / Dateien einfach hier hineinziehen.
+
+        - **Logs** – go to "Settings" → "Open app folder", then open the "logs" folder (files are sorted by date). (**Note:** logs may contain personal data such as your e-mail address. If you are unsure, send them to [info@sohacomp.com](mailto:info@sohacomp.com) instead.)
+        - **Logs** – gehe zu "Einstellungen" → "App Ordner öffnen" und öffne dann den Ordner "logs" (die Dateien sind nach Datum sortiert). (**Hinweis:** Logs können persönliche Daten wie deine E-Mail-Adresse enthalten. Wenn du unsicher bist, schicke sie stattdessen an [info@sohacomp.com](mailto:info@sohacomp.com).)
